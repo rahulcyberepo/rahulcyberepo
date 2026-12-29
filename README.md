@@ -1,4 +1,4 @@
-<a href="#challenges"><img width="100%" src="./y45h-orbit.svg" alt="Rahul Kumar Gupta · Y45H · Pentesting · Open the challenges"></a>
+<a href="#challenges"><img width="100%" src="./y45h-orbit.svg?v=mask2" alt="Rahul Kumar Gupta · Y45H · Pentesting · Open the challenges"></a>
 
 <div align="center">
 
