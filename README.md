@@ -10,11 +10,11 @@
 
 </div>
 
-I’m based in **Kolkata, India**, and looking for a **junior penetration tester** or **cybersecurity analyst** role. My projects focus on network security, web application access control and security reporting. I’ve completed **50+ TryHackMe labs** and run a three-machine VMware lab.
+I’m looking for a **junior penetration testing or VAPT role**. I’m based in Kolkata, India, and have completed **50+ TryHackMe labs**.
 
-I spent two years in digital marketing checking whether clicks turned into genuine enquiries. I bring the same habit to security testing. When a tool flags something, I want to know what the evidence actually proves.
+In digital marketing, I checked which clicks became genuine enquiries. Now I apply that same attention to evidence in my security projects. In a simulated sales portal, I found that an agent could export records belonging to other agents, even though the screen showed only assigned leads. [Try the case](#try-a-case) or [review my lab notes](#projects).
 
-[LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) · [Medium](https://medium.com/@rahulcyberepo) · [Portfolio source](https://github.com/rahulcyberepo/rahul-kumar-gupta-cybersecurity-portfolio)
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) · [Medium](https://medium.com/@rahulcyberepo)
 
 ## Projects
 
@@ -22,7 +22,7 @@ I spent two years in digital marketing checking whether clicks turned into genui
 
 **In progress**  ·  `Nmap`  `VMware`  `Kali Linux`  `Windows 7`  `Metasploitable`
 
-I’m building a journal of how network services appear from another machine. For each result, I record what I observed, what I can infer and what I still need to check.
+I use a three-machine VMware lab to compare which services are reachable across machines. For each result, I record what I observed, what I can infer and what I still need to check.
 
 <details>
 <summary><strong>Open the field notes</strong> · Three TCP port states</summary>
