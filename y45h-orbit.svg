@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+<title>Rahul Kumar Gupta | Y45H | Pentesting</title>
+<defs>
+<radialGradient id="sky" cx="82%" cy="48%" r="64%"><stop stop-color="#710f36"/><stop offset=".5" stop-color="#200d21"/><stop offset="1" stop-color="#080c16"/></radialGradient>
+<radialGradient id="ball" cx=".28" cy=".24" r=".79"><stop stop-color="#651432"/><stop offset=".85" stop-color="#120b20"/><stop offset="1" stop-color="#9f123d"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffaabd" opacity=".19"/></pattern>
+<style>
+.spin{animation:orbit 19s linear infinite}.track{animation:flow 4s linear infinite}.pulse{animation:pulse 2s ease-in-out infinite alternate}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes flow{to{stroke-dashoffset:-240}}@keyframes pulse{to{opacity:.23}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="350" rx="20" fill="url(#sky)"/><rect width="1200" height="350" fill="url(#dots)"/>
+<g transform="translate(968 174)" fill="none" stroke="#ff456f">
+<g class="spin"><circle r="159" stroke-dasharray="1 9" stroke-width="6"/><circle r="148" stroke-dasharray="65 24 5 94" stroke-width="2"/><circle cx="148" r="5" fill="#fff"/></g>
+<g transform="rotate(23)"><circle r="118" fill="url(#ball)" stroke-width="2"/>
+<g opacity=".76"><ellipse cy="-95" rx="70.0" ry="3"/><ellipse cy="-76" rx="90.3" ry="4"/><ellipse cy="-57" rx="103.3" ry="5"/><ellipse cy="-38" rx="111.7" ry="6"/><ellipse cy="-19" rx="116.5" ry="7"/><ellipse cy="0" rx="118.0" ry="8"/><ellipse cy="19" rx="116.5" ry="7"/><ellipse cy="38" rx="111.7" ry="6"/><ellipse cy="57" rx="103.3" ry="5"/><ellipse cy="76" rx="90.3" ry="4"/><ellipse cy="95" rx="70.0" ry="3"/>
+<ellipse rx="18" ry="118"/><ellipse rx="45" ry="118"/><ellipse rx="70" ry="118"/><ellipse rx="92" ry="118"/><ellipse rx="108" ry="118"/><ellipse rx="115" ry="118"/></g></g>
+<g transform="rotate(-23)"><ellipse rx="207" ry="45" stroke="#ff819a" opacity=".6"/><ellipse rx="207" ry="45" stroke="#fff" stroke-width="3" stroke-dasharray="12 228" class="track"/></g>
+<g fill="#fff" stroke-width="5"><circle cx="-46" cy="-65" r="6"/><circle cx="71" cy="38" r="6"/><circle cx="-84" cy="28" r="5"/></g>
+<g class="pulse" stroke-width="2"><circle cx="-46" cy="-65" r="16"/><circle cx="71" cy="38" r="16"/></g></g>
+<g font-family="monospace" fill="#ff537a" font-size="22" font-weight="bold" letter-spacing="3"><text x="58" y="77">Y45H  //  KOLKATA, IN</text>
+<text x="54" y="166" font-family="Arial, sans-serif" font-size="73" letter-spacing="-3" fill="#f8f8ff">Rahul Kumar Gupta</text>
+<text x="58" y="222" fill="#ff6b8e" letter-spacing="1" font-size="25">PENTESTING  /  WEB  /  NETWORK SECURITY</text>
+<text x="58" y="295" fill="#e8e8f4" letter-spacing="0" font-weight="normal" font-size="22"><tspan fill="#ff537a">&gt;_ </tspan>Explore the lab. Test your judgement.</text><rect x="595" y="276" width="12" height="23" class="pulse"/></g></svg>
