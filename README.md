@@ -2,17 +2,17 @@
 
 <img width="100%" alt="Rahul Kumar Gupta | Y45H" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090D16,65:370E20,100:C21940&amp;height=186&amp;section=header&amp;text=Rahul%20Kumar%20Gupta&amp;fontColor=FFFFFF&amp;fontSize=48&amp;fontAlignY=39&amp;desc=Y45H%20%20%2F%2F%20%20KOLKATA%2C%20INDIA&amp;descAlignY=61&amp;descSize=17&amp;descColor=FF8095" />
 
-<img width="90%" alt="Network security, access control and lab reports" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=23&amp;duration=2700&amp;pause=1600&amp;color=EF365C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Network+security+%2F+Web+application+testing;What+can+this+account+actually+access%3F;Test+the+policy.+Document+the+evidence.+Retest." />
-
-## Rahul Kumar Gupta | Cybersecurity & Penetration Testing
+**Pentesting &nbsp; / &nbsp; Web Application Security &nbsp; / &nbsp; Network Security**
 
 **[Live portfolio ↗](https://rahulcyberepo.github.io/rahul-kumar-gupta-cybersecurity-portfolio/) · [Projects](#projects) · [Try a case](#try-a-case) · [Training](#training) · [TryHackMe ↗](https://tryhackme.com/p/rahulcyberlabs)**
 
 </div>
 
-I’m looking for a **junior penetration testing or VAPT role**. I’m based in Kolkata, India, and have completed **50+ TryHackMe labs**.
+I test how web applications enforce permissions and how network services appear from different machines. These are my lab notes, test results and retest plans.
 
-In digital marketing, I checked which clicks became genuine enquiries. Now I apply that same attention to evidence in my security projects. In a simulated sales portal, I found that an agent could export records belonging to other agents, even though the screen showed only assigned leads. [Try the case](#try-a-case) or [review my lab notes](#projects).
+> **Can a sales agent export leads they can’t see?**
+>
+> In my simulated sales portal, the dashboard showed only assigned leads. The export included 12 leads belonging to someone else. [Try the case](#try-a-case) and decide what the evidence proves.
 
 [LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) · [Medium](https://medium.com/@rahulcyberepo)
 
@@ -87,6 +87,8 @@ The sample shows excessive access. It doesn’t establish theft or what happened
 </details>
 
 ## Training
+
+**50+ TryHackMe labs completed**
 
 - **Google Cybersecurity Professional Certificate** · Google
 - **Diploma in Cybersecurity** · iCSS, Kolkata
