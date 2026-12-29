@@ -6,7 +6,7 @@
 
 ## Rahul Kumar Gupta | Cybersecurity & Penetration Testing
 
-**[Projects](#projects) · [Try a case](#try-a-case) · [Training](#training) · [TryHackMe ↗](https://tryhackme.com/p/rahulcyberlabs)**
+**[Live portfolio ↗](https://rahulcyberepo.github.io/rahul-kumar-gupta-cybersecurity-portfolio/) · [Projects](#projects) · [Try a case](#try-a-case) · [Training](#training) · [TryHackMe ↗](https://tryhackme.com/p/rahulcyberlabs)**
 
 </div>
 
@@ -14,7 +14,7 @@ I’m based in **Kolkata, India**, and looking for a **junior penetration tester
 
 I spent two years in digital marketing checking whether clicks turned into genuine enquiries. I bring the same habit to security testing. When a tool flags something, I want to know what the evidence actually proves.
 
-[LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) · [Medium](https://medium.com/@rahulcyberepo) · [GitHub portfolio](https://github.com/rahulcyberepo/rahul-kumar-gupta-cybersecurity-portfolio)
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) · [Medium](https://medium.com/@rahulcyberepo) · [Portfolio source](https://github.com/rahulcyberepo/rahul-kumar-gupta-cybersecurity-portfolio)
 
 ## Projects
 
