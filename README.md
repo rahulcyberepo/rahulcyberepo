@@ -1,20 +1,71 @@
+<a href="#challenges"><img width="100%" src="./y45h-orbit.svg" alt="Rahul Kumar Gupta · Y45H · Pentesting · Open the challenges"></a>
+
 <div align="center">
 
-<img width="100%" alt="Rahul Kumar Gupta | Y45H" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090D16,65:370E20,100:C21940&amp;height=186&amp;section=header&amp;text=Rahul%20Kumar%20Gupta&amp;fontColor=FFFFFF&amp;fontSize=48&amp;fontAlignY=39&amp;desc=Y45H%20%20%2F%2F%20%20KOLKATA%2C%20INDIA&amp;descAlignY=61&amp;descSize=17&amp;descColor=FF8095" />
-
-**Pentesting &nbsp; / &nbsp; Web Application Security &nbsp; / &nbsp; Network Security**
-
-**[Live portfolio ↗](https://rahulcyberepo.github.io/rahul-kumar-gupta-cybersecurity-portfolio/) · [Projects](#projects) · [Try a case](#try-a-case) · [Training](#training) · [TryHackMe ↗](https://tryhackme.com/p/rahulcyberlabs)**
+**[◈ Portfolio ↗](https://rahulcyberepo.github.io/rahul-kumar-gupta-cybersecurity-portfolio/) &nbsp; · &nbsp; [Challenges](#challenges) &nbsp; · &nbsp; [Projects](#projects) &nbsp; · &nbsp; [Training](#training) &nbsp; · &nbsp; [TryHackMe ↗](https://tryhackme.com/p/rahulcyberlabs)**
 
 </div>
 
-I test how web applications enforce permissions and how network services appear from different machines. These are my lab notes, test results and retest plans.
+## Challenges
 
-> **Can a sales agent export leads they can’t see?**
->
-> In my simulated sales portal, the dashboard showed only assigned leads. The export included 12 leads belonging to someone else. [Try the case](#try-a-case) and decide what the evidence proves.
+**Pick a case.** Expand an answer to check your reasoning.
 
-[LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) · [Medium](https://medium.com/@rahulcyberepo)
+<details open>
+<summary><strong>01 &nbsp; / &nbsp; Web security &nbsp; · &nbsp; The extra 12 records</strong></summary>
+
+A sales agent can export only leads assigned to them. In this simulated portal, the dashboard shows their own leads. The export contains **40 records**, including **12 belonging to other agents**.
+
+**What would you put in the report?**
+
+<details>
+<summary>A · The on-screen filter proves access control works.</summary>
+
+The filter covers one view. The export needs its own check against the same policy.
+
+</details>
+
+<details>
+<summary>B · The export returned 12 records outside the agent’s scope.</summary>
+
+**Correct.** That’s the finding the sample supports. After the fix, repeat the export with the same data and confirm it contains only the 28 assigned records.
+
+</details>
+
+<details>
+<summary>C · All 40 customer records were stolen.</summary>
+
+The sample shows excessive access. It doesn’t establish theft or what happened to the records afterward.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>02 &nbsp; / &nbsp; Network security &nbsp; · &nbsp; A silent port</strong></summary>
+
+A port that was open yesterday now shows **filtered** in my VMware lab. What does today's result establish?
+
+<details>
+<summary>A · The service has stopped.</summary>
+
+The result leaves the service state unknown. A filtering rule could prevent a response even if the service is still running.
+
+</details>
+
+<details>
+<summary>B · A firewall on the host blocked the traffic.</summary>
+
+That’s one possible explanation. This result alone can’t tell us where the traffic was filtered.
+
+</details>
+
+<details>
+<summary>C · I can’t tell whether the port is open or closed.</summary>
+
+**Correct.** I’d record the result as filtered and compare it with the machine’s service inventory and firewall logs.
+
+</details>
+</details>
 
 ## Projects
 
@@ -59,33 +110,6 @@ I compared two sample summaries against the review. My checks flag incorrect cou
 
 </details>
 
-## Try a case
-
-**You’re reviewing a sales portal.** An agent can see only their own leads on screen. A sample export contains 40 records, including 12 assigned to someone else. The policy allows exports of assigned leads only.
-
-**Which conclusion belongs in the report?** Expand your choice.
-
-<details>
-<summary>A · The on-screen filter proves access control works.</summary>
-
-The filter covers one view. The export needs its own check against the same policy.
-
-</details>
-
-<details>
-<summary>B · The export returned 12 records outside the agent’s scope.</summary>
-
-**Correct.** That’s the finding the sample supports. After the fix, repeat the export with the same data and confirm it contains only the 28 assigned records.
-
-</details>
-
-<details>
-<summary>C · All 40 customer records were stolen.</summary>
-
-The sample shows excessive access. It doesn’t establish theft or what happened to the records afterward.
-
-</details>
-
 ## Training
 
 **50+ TryHackMe labs completed**
@@ -102,7 +126,11 @@ The sample shows excessive access. It doesn’t establish theft or what happened
 
 </details>
 
+
 ---
 
-<p align="center"><a href="https://tryhackme.com/p/rahulcyberlabs">TryHackMe</a> &nbsp; / &nbsp; <a href="https://github.com/rahulcyberepo?tab=repositories">Repositories</a> &nbsp; / &nbsp; <a href="#projects">Back to projects ↑</a></p>
+<div align="center">
 
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-gupta-cyberr/) &nbsp; / &nbsp; [Medium](https://medium.com/@rahulcyberepo) &nbsp; / &nbsp; [Back to challenges ↑](#challenges)
+
+</div>
